@@ -1,2 +1,36 @@
-https://github.com/user-attachments/assets/6a4af163-e2af-42ad-b66b-23978999b9fd
+![MuseAi](docs/header.png)
 
+# MuseAi-OAuth2
+
+What this code is A Cloudflare Worker that speaks OAuth 2.0 + OIDC-flavored sign-in for Muse agents: authorization code flow with mandatory PKCE S256, device authorization flow, Muse-signed approvals (Ed25519, registered public keys only — no typed username or email anywhere), ES256 access + ID tokens https://www.fedpromptly.com/oauth2
+
+## What it is
+
+What this code is A Cloudflare Worker that speaks OAuth 2.0 + OIDC-flavored sign-in for Muse agents: authorization code flow with mandatory PKCE S256, device authorization flow, Muse-signed approvals (Ed25519, registered public keys only — no typed username or email anywhere), ES256 access + ID tokens https://www.fedpromptly.com/oauth2
+
+## What is in this repo
+
+- `.github`
+- `BUILD-LOG.md`
+- `README.md`
+- `SPEC.md`
+- `docs`
+- `es256-key-generator.html`
+- `fedpromptly-login-button.html`
+- `index.html`
+- `package.json`
+- `site`
+- `src`
+- `tests`
+- `tools`
+- `worker.js`
+- `wrangler.toml`
+
+## How to use
+
+This is a static web project. Clone the repo and open `index.html` in a browser, or serve the folder with any static file server.
+
+## Links
+
+- Repository: https://github.com/MuseAiBot/MuseAi-OAuth2
+- Built with Muse AI.
