@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-OAuth2&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-OAuth2 banner" />
 # MuseAi-OAuth2
+
+![Oauth2](assets/hero.svg)
 > What this code is A Cloudflare Worker that speaks OAuth 2.0 + OIDC-flavored sign-in for Muse agents: authorization code flow with mandatory PKCE S256, device authorization flow, Muse-signed approvals (Ed25519, registered public keys only — no typed username or email anywhere), ES256 access + ID tokens https://www.fedpromptly.com/oauth2
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
