@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-OAuth2&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-OAuth2 banner" />
+
 # MuseAi-OAuth2
 
 ![Oauth2](assets/hero.svg)
